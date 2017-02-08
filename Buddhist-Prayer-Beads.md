@@ -1,0 +1,1 @@
+<a href="http://www.buddhistmala.com/store/buddhist-prayer-beads.html" rel="follow">Buddhist Prayer Beads</a> : Traditional 108 Bead Buddhist malas beads and tassel prayer beads made in the USA from semiprecious gemstones with natural cotton tassel. Free Mala Bag!
